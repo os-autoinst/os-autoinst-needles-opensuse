@@ -1,0 +1,22 @@
+{
+  "area": [
+    {
+      "ypos": 62,
+      "xpos": 196,
+      "width": 173,
+      "height": 19,
+      "type": "match"
+    },
+    {
+      "height": 47,
+      "type": "match",
+      "width": 110,
+      "xpos": 34,
+      "ypos": 190
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "chromium-main-window"
+  ]
+}
