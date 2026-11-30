@@ -1,0 +1,27 @@
+{
+  "area": [
+    {
+      "xpos": 683,
+      "ypos": 143,
+      "height": 31,
+      "type": "match",
+      "width": 58
+    },
+    {
+      "type": "match",
+      "height": 18,
+      "click_point": {
+        "xpos": 46.5,
+        "ypos": 9.5
+      },
+      "width": 89,
+      "xpos": 806,
+      "ypos": 274
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "make-chrome-faster",
+    "make-chromium-faster"
+  ]
+}
