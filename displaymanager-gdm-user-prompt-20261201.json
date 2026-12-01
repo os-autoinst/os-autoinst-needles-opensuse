@@ -1,0 +1,25 @@
+{
+  "area": [
+    {
+      "xpos": 963,
+      "height": 29,
+      "width": 61,
+      "type": "match",
+      "ypos": 0
+    },
+    {
+      "ypos": 404,
+      "xpos": 347,
+      "height": 45,
+      "type": "match",
+      "width": 154
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "ENV-DESKTOP-gnome",
+    "ENV-DISTRI-opensuse",
+    "displaymanager",
+    "displaymanager-user-prompt"
+  ]
+}
