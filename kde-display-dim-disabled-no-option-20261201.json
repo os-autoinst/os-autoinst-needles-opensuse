@@ -1,0 +1,16 @@
+{
+  "area": [
+    {
+      "xpos": 321,
+      "type": "match",
+      "ypos": 261,
+      "width": 154,
+      "height": 129
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "ENV-DESKTOP-kde",
+    "kde-display-dim-disabled"
+  ]
+}
