@@ -1,0 +1,33 @@
+{
+  "area": [
+    {
+      "height": 30,
+      "ypos": 222,
+      "width": 280,
+      "xpos": 372,
+      "type": "match"
+    },
+    {
+      "xpos": 311,
+      "type": "match",
+      "height": 20,
+      "ypos": 268,
+      "width": 271
+    },
+    {
+      "ypos": 519,
+      "width": 403,
+      "height": 31,
+      "type": "match",
+      "click_point": {
+        "xpos": 307.5,
+        "ypos": 14.5
+      },
+      "xpos": 317
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "polkit-unmount-auth-required"
+  ]
+}
