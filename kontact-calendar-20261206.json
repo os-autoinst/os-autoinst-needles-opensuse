@@ -1,0 +1,22 @@
+{
+  "area": [
+    {
+      "ypos": 429,
+      "xpos": 148,
+      "type": "match",
+      "width": 332,
+      "height": 94
+    },
+    {
+      "type": "match",
+      "xpos": 148,
+      "ypos": 218,
+      "width": 115,
+      "height": 46
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "kontact-calendar"
+  ]
+}
