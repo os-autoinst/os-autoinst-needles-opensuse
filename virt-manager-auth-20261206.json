@@ -1,0 +1,22 @@
+{
+  "area": [
+    {
+      "height": 19,
+      "width": 106,
+      "type": "match",
+      "ypos": 548,
+      "xpos": 574
+    },
+    {
+      "width": 74,
+      "ypos": 430,
+      "xpos": 364,
+      "type": "match",
+      "height": 24
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "virt-manager-auth"
+  ]
+}
