@@ -1,0 +1,25 @@
+{
+  "area": [
+    {
+      "height": 153,
+      "width": 234,
+      "ypos": 308,
+      "xpos": 278,
+      "type": "match"
+    },
+    {
+      "type": "match",
+      "xpos": 360,
+      "ypos": 668,
+      "width": 283,
+      "height": 90
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "ENV-DESKTOP-gnome",
+    "ENV-DISTRI-opensuse",
+    "ENV-INSTLANG-en_US",
+    "originUser-login-dm"
+  ]
+}
