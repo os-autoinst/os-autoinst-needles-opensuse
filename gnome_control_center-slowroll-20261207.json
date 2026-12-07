@@ -1,0 +1,64 @@
+{
+  "area": [
+    {
+      "height": 307,
+      "xpos": 361,
+      "width": 302,
+      "type": "match",
+      "ypos": 405
+    },
+    {
+      "xpos": 16,
+      "width": 178,
+      "type": "match",
+      "ypos": 103,
+      "height": 129
+    },
+    {
+      "height": 176,
+      "ypos": 90,
+      "type": "match",
+      "width": 214,
+      "xpos": 157
+    },
+    {
+      "xpos": 364,
+      "width": 301,
+      "type": "exclude",
+      "ypos": 422,
+      "height": 27
+    },
+    {
+      "ypos": 478,
+      "type": "exclude",
+      "width": 304,
+      "xpos": 363,
+      "height": 32
+    },
+    {
+      "xpos": 363,
+      "type": "exclude",
+      "ypos": 533,
+      "width": 303,
+      "height": 30
+    },
+    {
+      "height": 28,
+      "xpos": 363,
+      "type": "exclude",
+      "ypos": 588,
+      "width": 303
+    },
+    {
+      "xpos": 363,
+      "ypos": 643,
+      "type": "exclude",
+      "width": 306,
+      "height": 39
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "test-gnome_control_center-1"
+  ]
+}
