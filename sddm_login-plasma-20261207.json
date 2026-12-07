@@ -1,0 +1,32 @@
+{
+  "area": [
+    {
+      "width": 104,
+      "type": "match",
+      "height": 25,
+      "xpos": 372,
+      "ypos": 447
+    },
+    {
+      "height": 27,
+      "xpos": 1,
+      "ypos": 738,
+      "type": "match",
+      "width": 245
+    },
+    {
+      "height": 53,
+      "xpos": 361,
+      "ypos": 437,
+      "width": 15,
+      "type": "exclude"
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "ENV-DESKTOP-kde",
+    "displaymanager",
+    "displaymanager-password-prompt",
+    "sddm"
+  ]
+}
