@@ -1,0 +1,22 @@
+{
+  "area": [
+    {
+      "ypos": 36,
+      "type": "match",
+      "xpos": 387,
+      "width": 250,
+      "height": 31
+    },
+    {
+      "ypos": 122,
+      "width": 130,
+      "type": "match",
+      "xpos": 7,
+      "height": 223
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "evolution_choose_backupfile_torestore"
+  ]
+}
