@@ -1,0 +1,22 @@
+{
+  "area": [
+    {
+      "xpos": 446,
+      "type": "match",
+      "height": 18,
+      "ypos": 188,
+      "width": 45
+    },
+    {
+      "width": 54,
+      "ypos": 216,
+      "xpos": 657,
+      "type": "match",
+      "height": 23
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "url_check"
+  ]
+}
