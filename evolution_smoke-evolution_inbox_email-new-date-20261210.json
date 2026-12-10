@@ -1,0 +1,22 @@
+{
+  "area": [
+    {
+      "ypos": 192,
+      "height": 23,
+      "xpos": 504,
+      "type": "match",
+      "width": 289
+    },
+    {
+      "ypos": 46,
+      "height": 19,
+      "xpos": 430,
+      "type": "match",
+      "width": 48
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "evolution_inbox_email"
+  ]
+}
