@@ -1,0 +1,36 @@
+{
+  "area": [
+    {
+      "width": 181,
+      "type": "match",
+      "ypos": 197,
+      "xpos": 568,
+      "height": 19
+    },
+    {
+      "xpos": 369,
+      "type": "match",
+      "width": 495,
+      "ypos": 332,
+      "height": 35
+    },
+    {
+      "height": 21,
+      "width": 56,
+      "type": "match",
+      "ypos": 331,
+      "xpos": 83
+    },
+    {
+      "height": 16,
+      "type": "match",
+      "ypos": 458,
+      "width": 42,
+      "xpos": 79
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "qgis"
+  ]
+}
