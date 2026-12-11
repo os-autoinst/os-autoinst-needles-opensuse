@@ -1,0 +1,15 @@
+{
+  "area": [
+    {
+      "xpos": 286,
+      "ypos": 195,
+      "width": 446,
+      "height": 380,
+      "type": "match"
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "authentication-required"
+  ]
+}
