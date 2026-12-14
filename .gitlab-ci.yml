@@ -1,7 +1,18 @@
 image: registry.opensuse.org/home/okurz/container/ca/containers/tumbleweed:curl-jq-ssh-git
 
 stages:
+  - check_and_rotate_keys
   - mirror
+
+
+check-and-rotate-keys:
+    image: registry.opensuse.org/home/okurz/container/ca/containers/tumbleweed:python-gitlab
+    stage: check_and_rotate_keys
+    rules:
+          - if: $CI_PIPELINE_SOURCE == "schedule"
+    script:
+          - curl -sL https://raw.githubusercontent.com/os-autoinst/os-autoinst-scripts/refs/heads/master/rotate-gitlab-token.py -o rotate-glab-token.py
+          - python3 rotate-glab-token.py -t CI_Push_Token
 
 mirror-from-github:
     retry: 2
