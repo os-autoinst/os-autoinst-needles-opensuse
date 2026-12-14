@@ -1,0 +1,22 @@
+{
+  "area": [
+    {
+      "xpos": 29,
+      "type": "match",
+      "ypos": 46,
+      "height": 18,
+      "width": 111
+    },
+    {
+      "xpos": 302,
+      "ypos": 222,
+      "type": "match",
+      "height": 23,
+      "width": 60
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "adminer-login"
+  ]
+}
