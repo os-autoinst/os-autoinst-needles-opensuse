@@ -1,0 +1,26 @@
+{
+  "area": [
+    {
+      "height": 38,
+      "width": 199,
+      "xpos": 364,
+      "ypos": 139,
+      "type": "match"
+    },
+    {
+      "ypos": 144,
+      "type": "match",
+      "width": 139,
+      "height": 32,
+      "click_point": {
+        "xpos": 118,
+        "ypos": 15
+      },
+      "xpos": 738
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "terminal-close-window"
+  ]
+}
