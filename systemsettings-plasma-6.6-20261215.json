@@ -1,0 +1,24 @@
+{
+  "area": [
+    {
+      "type": "match",
+      "height": 674,
+      "xpos": 54,
+      "width": 917,
+      "ypos": 31
+    },
+    {
+      "height": 453,
+      "ypos": 246,
+      "width": 244,
+      "xpos": 56,
+      "type": "exclude"
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "ENV-DESKTOP-kde",
+    "systemsettings",
+    "test-systemsettings-1"
+  ]
+}
