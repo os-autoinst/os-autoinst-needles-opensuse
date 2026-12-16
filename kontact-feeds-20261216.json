@@ -1,0 +1,22 @@
+{
+  "area": [
+    {
+      "height": 48,
+      "xpos": 146,
+      "ypos": 252,
+      "width": 72,
+      "type": "match"
+    },
+    {
+      "width": 203,
+      "type": "match",
+      "xpos": 63,
+      "height": 35,
+      "ypos": 179
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "kontact-feeds"
+  ]
+}
