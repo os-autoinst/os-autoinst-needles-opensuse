@@ -1,0 +1,19 @@
+{
+  "area": [
+    {
+      "xpos": 62,
+      "height": 29,
+      "click_point": {
+        "xpos": 52,
+        "ypos": 17
+      },
+      "ypos": 26,
+      "type": "match",
+      "width": 122
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "agama-overview-tab"
+  ]
+}
