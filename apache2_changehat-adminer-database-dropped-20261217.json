@@ -1,0 +1,33 @@
+{
+  "area": [
+    {
+      "xpos": 307,
+      "height": 23,
+      "ypos": 505,
+      "type": "match",
+      "width": 64
+    },
+    {
+      "xpos": 306,
+      "height": 28,
+      "type": "match",
+      "width": 157,
+      "ypos": 218
+    },
+    {
+      "ypos": 576,
+      "width": 50,
+      "type": "match",
+      "click_point": {
+        "ypos": 9,
+        "xpos": 26
+      },
+      "xpos": 311,
+      "height": 21
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "adminer-click-drop-database-test"
+  ]
+}
