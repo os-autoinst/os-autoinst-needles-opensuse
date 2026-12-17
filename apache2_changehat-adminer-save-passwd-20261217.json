@@ -1,0 +1,26 @@
+{
+  "area": [
+    {
+      "ypos": 126,
+      "type": "match",
+      "width": 262,
+      "height": 19,
+      "xpos": 289
+    },
+    {
+      "type": "match",
+      "width": 41,
+      "ypos": 299,
+      "click_point": {
+        "ypos": 8.5,
+        "xpos": 20.5
+      },
+      "height": 17,
+      "xpos": 623
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "adminer-save-passwd"
+  ]
+}
