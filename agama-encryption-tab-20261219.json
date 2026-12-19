@@ -1,0 +1,15 @@
+{
+  "area": [
+    {
+      "type": "match",
+      "ypos": 150,
+      "xpos": 780,
+      "height": 26,
+      "width": 84
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "agama-encryption-tab"
+  ]
+}
