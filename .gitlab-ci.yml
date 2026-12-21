@@ -8,6 +8,9 @@ stages:
 check-and-rotate-keys:
     image: registry.opensuse.org/home/okurz/container/ca/containers/tumbleweed:python-gitlab
     stage: check_and_rotate_keys
+    retry:
+        max: 2
+        when: runner_system_failure
     rules:
           - if: $CI_PIPELINE_SOURCE == "schedule"
     script:
